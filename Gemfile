@@ -16,7 +16,7 @@ end
 
 group :development do
   gem "bundler-audit", "~> 0.9"
-  gem "nokogiri", "~> 1.19", ">= 1.19.7"
+  gem "nokogiri", "~> 1.20"
 end
 
 platforms :windows, :jruby do
